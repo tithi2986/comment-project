@@ -1,0 +1,90 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  justify-content: center;
+  display: flex;
+  height: 100vh; 
+  align-items: center;
+  background-color: beige;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.post{
+  width: 300px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 15px;
+  border: 1px solid whitesmoke;
+}
+.post-image img{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin: 8px;
+}
+
+.post-header{
+  display: flex;
+  align-items: center;
+}
+
+.user-name{
+  font-weight: bold;
+}
+.user-location{
+  font-style: oblique;
+}
+
+.div{
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin: 5px 10px;
+}
+
+.post-center img{
+  width: 100%;
+}
+
+.left{
+  display: flex;
+  gap: 12px;
+  margin: 10px;
+  font-size: 17px;
+}
+.post-icons{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.right{
+  display: flex;
+  font-size: 17px;
+  margin: 10px;
+}
+
+.post-icons:hover{
+  cursor: pointer;
+}
+.caption{
+  margin-left: 10px;
+  margin-bottom: 10px;
+}
+.input{
+  padding: 5px;
+  border: 2px solid !important;
+  border-radius: 5px;
+  margin: 10px 12px;
+}
+
+.button{
+  padding: 5px 9px;
+  background-color:rgb(51, 16, 224);
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+.comments{
+  margin: 7px 10px;
+}
